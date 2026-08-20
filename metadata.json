@@ -1,0 +1,6 @@
+{
+  "name": "SF STUDIO",
+  "description": "SF STUDIO by Sushil Kumar - Premium Wedding Photography & Cinematic Films in Lucknow, UP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

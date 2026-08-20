@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+    <defs>
+      <radialGradient id="bgGrad" cx="50%" cy="50%" r="70%">
+        <stop offset="0%" stop-color="#4a2c11" />
+        <stop offset="100%" stop-color="#1a0d05" />
+      </radialGradient>
+      <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fef08a" />
+        <stop offset="50%" stop-color="#d4af37" />
+        <stop offset="100%" stop-color="#854d0e" />
+      </linearGradient>
+      <pattern id="luxPattern" width="60" height="60" patternUnits="userSpaceOnUse">
+        <path d="M 30,0 L 60,30 L 30,60 L 0,30 Z" fill="none" stroke="rgba(212, 175, 55, 0.07)" stroke-width="1" />
+        <circle cx="30" cy="30" r="2" fill="rgba(212,175,55,0.15)" />
+      </pattern>
+      <filter id="softGlow">
+        <feGaussianBlur stdDeviation="8" result="blur" />
+        <feComposite in="SourceGraphic" in2="blur" operator="over" />
+      </filter>
+    </defs>
+    
+    <!-- Background Canvas -->
+    <rect width="1200" height="900" fill="url(#bgGrad)" />
+    <rect width="1200" height="900" fill="url(#luxPattern)" />
+    
+    <!-- Ambient Photographic Glows -->
+    <circle cx="600" cy="400" r="320" fill="#ffaa44" opacity="0.12" filter="url(#softGlow)" />
+    <circle cx="300" cy="650" r="200" fill="#d4af37" opacity="0.08" filter="url(#softGlow)" />
+    <circle cx="900" cy="250" r="220" fill="#ffaa44" opacity="0.08" filter="url(#softGlow)" />
+
+    <!-- Ornate Frame Borders -->
+    <rect x="40" y="40" width="1120" height="820" fill="none" stroke="rgba(212, 175, 55, 0.35)" stroke-width="1.5" />
+    <rect x="52" y="52" width="1096" height="796" fill="none" stroke="rgba(212, 175, 55, 0.15)" stroke-width="1" stroke-dasharray="4,4" />
+    
+    <!-- Corner Ornaments -->
+    <g stroke="#d4af37" stroke-width="1.5" fill="none">
+      <!-- Top-Left -->
+      <path d="M 40,75 L 75,75 L 75,40" />
+      <circle cx="75" cy="75" r="3" fill="#d4af37" />
+      <!-- Top-Right -->
+      <path d="M 1160,75 L 1125,75 L 1125,40" />
+      <circle cx="1125" cy="75" r="3" fill="#d4af37" />
+      <!-- Bottom-Left -->
+      <path d="M 40,825 L 75,825 L 75,860" />
+      <circle cx="75" cy="825" r="3" fill="#d4af37" />
+      <!-- Bottom-Right -->
+      <path d="M 1160,825 L 1125,825 L 1125,860" />
+      <circle cx="1125" cy="825" r="3" fill="#d4af37" />
+    </g>
+
+    <!-- Center Cinematic Camera / Studio Emblem -->
+    <g transform="translate(600, 320)" text-anchor="middle">
+      <circle cx="0" cy="0" r="70" fill="#0d1017" stroke="url(#goldGrad)" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="54" fill="none" stroke="rgba(212,175,55,0.4)" stroke-width="1" stroke-dasharray="3,3" />
+      
+      <!-- Aperture Blades Icon -->
+      <path d="M -24,-12 L 0,-28 L 24,-12 L 24,16 L 0,28 L -24,16 Z" fill="none" stroke="#d4af37" stroke-width="2" />
+      <circle cx="0" cy="0" r="8" fill="#d4af37" opacity="0.9" />
+    </g>
+
+    <!-- Studio Watermark & Category Tag -->
+    <text x="600" y="460" text-anchor="middle" fill="#d4af37" font-family="'Cinzel', Georgia, serif" font-size="16" letter-spacing="8" font-weight="600">
+      SF STUDIO • SUSHIL KUMAR
+    </text>
+
+    <rect x="475" y="485" width="250" height="32" rx="16" fill="rgba(212,175,55,0.12)" stroke="rgba(212,175,55,0.5)" stroke-width="1" />
+    <text x="600" y="506" text-anchor="middle" fill="#fef08a" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" letter-spacing="3">
+      PRE-WEDDING
+    </text>
+
+    <!-- Photo Title & Description -->
+    <text x="600" y="580" text-anchor="middle" fill="#ffffff" font-family="'Cormorant Garamond', Georgia, serif" font-size="44" font-weight="600">
+      Sunset Pre-Wedding Silhouette
+    </text>
+
+    <text x="600" y="625" text-anchor="middle" fill="#e2ded4" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="400" letter-spacing="1">
+      Golden Hour at Gomti Riverfront
+    </text>
+
+    <!-- Bottom Location & Signature -->
+    <line x1="450" y1="670" x2="750" y2="670" stroke="rgba(212,175,55,0.3)" stroke-width="1" />
+    <text x="600" y="710" text-anchor="middle" fill="#a8a29e" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" letter-spacing="3">
+      LUCKNOW, UTTAR PRADESH • +91 8853786672
+    </text>
+  </svg>
